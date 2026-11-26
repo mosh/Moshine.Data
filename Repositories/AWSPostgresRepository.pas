@@ -65,7 +65,7 @@ type
       if(not String.IsNullOrEmpty(_filename))then
       begin
         connection.ProvideClientCertificatesCallback := method (clientCerts:X509CertificateCollection); begin
-            clientCerts.add(_certificate);
+            clientCerts.Add(_certificate);
           end;
       end;
       exit connection;

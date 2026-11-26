@@ -36,7 +36,7 @@ type
           if(not String.IsNullOrEmpty(item.Certificate))then
           begin
             var folderName := Path.GetDirectoryName(item.Certificate);
-            if(String.isNullOrEmpty(folderName))then
+            if(String.IsNullOrEmpty(folderName))then
             begin
               item.Certificate := Path.Combine(rootFolder,item.Certificate);
             end;

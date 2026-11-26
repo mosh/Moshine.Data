@@ -7,8 +7,9 @@
     <OutputType>Library</OutputType>
     <AssemblyName>Moshine.Data</AssemblyName>
     <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
-    <TargetFramework>.NETStandard2.0</TargetFramework>
+    <TargetFramework>.NET10.0</TargetFramework>
     <Mode>Echoes</Mode>
+    <CreateNuGetPackage>True</CreateNuGetPackage>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <Optimize>False</Optimize>
@@ -26,13 +27,10 @@
     <EnableUnmanagedDebugging>False</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Echoes">
-      <Private>True</Private>
-    </Reference>
-    <NuGetReference Include="Dapper:[1.50.7]">
+    <NuGetReference Include="Dapper:[2.1.100]">
       <Private>True</Private>
     </NuGetReference>
-    <NuGetReference Include="npgsql:[4.0.4]">
+    <NuGetReference Include="Npgsql:[10.0.4]">
       <Private>True</Private>
     </NuGetReference>
     <NuGetReference Include="Newtonsoft.Json:[12.0.1]">
@@ -52,6 +50,7 @@
     <Compile Include="Repositories\AWSPostgresRepository.pas" />
     <Compile Include="Connections.pas" />
     <Compile Include="Connection.pas" />
+    <Compile Include="Version.pas" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath)\RemObjects Software\Elements\RemObjects.Elements.targets" />
 </Project>
