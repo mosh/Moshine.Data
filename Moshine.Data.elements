@@ -27,7 +27,7 @@
     <EnableUnmanagedDebugging>False</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <NuGetReference Include="Dapper:[2.1.100]">
+    <NuGetReference Include="Dapper:[2.1.44]">
       <Private>True</Private>
     </NuGetReference>
     <NuGetReference Include="Npgsql:[10.0.4]">
